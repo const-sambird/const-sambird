@@ -17,8 +17,7 @@ Here are some ideas to get you started:
 
 I'm Sam, a computer science doctoral candidate at the [University of Oklahoma](https://cs.ou.edu).
 
-- 🧑‍💻 My dissertation topic is 'data management using machine learning and quantum computers for large-scale database applications'
-  - 🔭 My work in this area can be found in the [qDINA](https://github.com/const-sambird/dina) and the [corresponding benchmark](https://github.com/const-sambird/qdina-bench) repositories
+- 🧑‍💻 My dissertation topic is 'quantum computing for distributed database query optimisation'
 - 📚 I have a master's degree in computer science from OU
 - 📝 I've previously looked into [collective communication operations](https://github.com/const-sambird/collectives) and [matrix multiplication](https://github.com/const-sambird/summa) in distributed systems
 - 🛜 I have a website with more information at [sambird.org](https://sambird.org)
